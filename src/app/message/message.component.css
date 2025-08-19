@@ -1,0 +1,33 @@
+.message {
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  max-width: 100%;
+}
+
+.user-message {
+  background-color: #fee1ee;
+  text-align: right;
+  margin-left: 50%;
+}
+
+.assistant-message {
+  background-color: #97c0c1;
+  text-align: left;
+  margin-right: 50%;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 5px;
+}
+
+.message-content {
+  font-size: 14px;
+}
+.message-container {
+  margin-bottom: 100px;
+}

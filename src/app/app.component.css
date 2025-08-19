@@ -1,0 +1,14 @@
+mat-toolbar {
+    color: #fff;
+    background-color: #a11358;
+    /* default colour is neutral */
+}
+
+mat-toolbar-row {
+    justify-content: center;
+}
+
+.example-spacer {
+    flex: 1 1 0;
+  }
+

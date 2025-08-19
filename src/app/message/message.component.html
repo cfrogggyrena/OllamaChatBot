@@ -1,0 +1,13 @@
+ <div class="message" [ngClass]="{'user-message': message.role === 'user', 'assistant-message': message.role === 'assistant'}">
+  <div class="message-header">
+    <span class="message-user">{{ message.role === 'user' ? 'You' : 'Assistant' }}</span>
+    <span class="message-time">{{ message.time }}</span>
+  </div>
+  <div class="message-content">
+    {{ message.content }}
+  </div>
+</div>
+
+
+
+
